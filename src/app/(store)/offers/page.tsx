@@ -4,10 +4,11 @@ import { OfferCard, offerTargetHref } from "@/components/store/offer-card";
 import { ProductRail } from "@/components/store/product-rail";
 import { getActiveOffersForDisplay, getLiveOffersForPricing } from "@/lib/data/offers";
 import { getProducts } from "@/lib/data/products";
+import { SITE_NAME } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Offers & Deals",
-  description: "Explore every active discount and promotion at Aurelle — updated in real time.",
+  description: `Explore every active discount and promotion at ${SITE_NAME} — updated in real time.`,
 };
 
 export default async function OffersPage() {

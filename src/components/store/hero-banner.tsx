@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button";
+import { SITE_NAME } from "@/lib/constants";
 
 export function HeroBanner() {
   return (
@@ -27,7 +28,7 @@ export function HeroBanner() {
         <div className="relative aspect-4/3 overflow-hidden rounded-2xl bg-muted md:aspect-square">
           <Image
             src="https://picsum.photos/seed/aurelle-hero/1200/1200"
-            alt="A curated flat-lay of Aurelle skincare and makeup essentials"
+            alt={`A curated flat-lay of ${SITE_NAME} skincare and makeup essentials`}
             fill
             preload
             sizes="(min-width: 768px) 50vw, 100vw"

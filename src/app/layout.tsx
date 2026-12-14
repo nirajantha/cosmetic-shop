@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import { Toaster } from "@/components/ui/sonner";
 import "./globals.css";
+import { SITE_NAME } from "@/lib/constants";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -20,8 +21,8 @@ const siteUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Aurelle — Premium Cosmetics & Skincare",
-    template: "%s | Aurelle",
+    default: `${SITE_NAME} — Premium Cosmetics & Skincare`,
+    template: `%s | ${SITE_NAME}`,
   },
   description:
     "Shop authentic makeup, skincare, hair and body essentials from the world's most-loved beauty brands, with fast delivery and unbeatable prices.",

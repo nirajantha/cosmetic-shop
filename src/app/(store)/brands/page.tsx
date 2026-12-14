@@ -3,10 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { getActiveBrands } from "@/lib/data/brands";
+import { SITE_NAME } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "All Brands",
-  description: "Browse every authentic beauty brand available at Aurelle.",
+  description: `Browse every authentic beauty brand available at ${SITE_NAME}.`,
 };
 
 export default async function BrandsPage() {

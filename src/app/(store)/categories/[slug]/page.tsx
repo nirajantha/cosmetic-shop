@@ -11,6 +11,7 @@ import { getActiveBrands } from "@/lib/data/brands";
 import { getCategoryBySlug } from "@/lib/data/categories";
 import { getLiveOffersForPricing } from "@/lib/data/offers";
 import { getProducts, type ProductSort } from "@/lib/data/products";
+import { SITE_NAME } from "@/lib/constants";
 
 interface CategoryPageProps {
   params: Promise<{ slug: string }>;
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
   const siteUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
   const description =
     category.description ??
-    `Shop ${category.name} at Aurelle — authentic products, competitive pricing and convenient delivery.`;
+    `Shop ${category.name} at ${SITE_NAME} — authentic products, competitive pricing and convenient delivery.`;
 
   return {
     title: category.name,

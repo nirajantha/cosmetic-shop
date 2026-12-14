@@ -12,7 +12,7 @@ export async function SiteFooter() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-8 border-b border-border pb-10 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="font-heading text-xl">Join the Aurelle list</p>
+            <p className="font-heading text-xl">Join the {SITE_NAME} list</p>
             <p className="mt-1 text-sm text-muted-foreground">
               New arrivals, exclusive offers and beauty tips — straight to your inbox.
             </p>

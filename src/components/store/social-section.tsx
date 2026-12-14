@@ -6,7 +6,7 @@ export function SocialSection() {
   return (
     <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <div className="mb-6 text-center">
-        <h2 className="font-heading text-2xl">Tag us @aurelle.beauty</h2>
+        <h2 className="font-heading text-2xl">Tag us on social media</h2>
         <p className="mt-1 text-sm text-muted-foreground">Share your routine for a chance to be featured.</p>
       </div>
       <div className="grid grid-cols-3 gap-2 sm:gap-3 md:grid-cols-6">

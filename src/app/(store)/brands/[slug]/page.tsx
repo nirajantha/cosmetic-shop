@@ -9,6 +9,7 @@ import { getBrandBySlug } from "@/lib/data/brands";
 import { getAllActiveCategories } from "@/lib/data/categories";
 import { getLiveOffersForPricing } from "@/lib/data/offers";
 import { getProducts, type ProductSort } from "@/lib/data/products";
+import { SITE_NAME } from "@/lib/constants";
 
 interface BrandPageProps {
   params: Promise<{ slug: string }>;
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: BrandPageProps): Promise<Meta
 
   const siteUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
   const description =
-    brand.description ?? `Shop authentic ${brand.name} products at Aurelle with fast, reliable delivery.`;
+    brand.description ?? `Shop authentic ${brand.name} products at ${SITE_NAME} with fast, reliable delivery.`;
 
   return {
     title: `${brand.name} Products`,
